@@ -14,7 +14,7 @@ dependencies = [
     "pydantic-settings>=2.14.2",
     "python-dotenv>=1.2.0",
     "alembic>=1.18.0",
-    "httpx>=0.28.0",
+    "httpx>=0.29.0",
     "miniopy-async>=1.23.0",
     # >=0.75.0 for w2v_common.auth.entitlement (LICENSE_GATE) — the tenant
     # entitlement STATE gate on src/api/routes/batches.py depends on it.
@@ -93,9 +93,9 @@ dev = [
     "pytest>=9.0.0",
     "pytest-asyncio>=1.3.0",
     "pytest-timeout>=2.4.0",
-    "httpx>=0.28.0",
+    "httpx>=0.29.0",
     "ruff>=0.17.6",
-    "ty>=0.0.107",
+    "ty>=0.0.112",
     "pip-audit>=2.10.0",
     # pip is a transitive dep of pip-audit (pip-audit -> pip-api -> pip).
     # Explicit floor: pip < 26.2 is vulnerable to PYSEC-2026-3721.
