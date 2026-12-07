@@ -59,7 +59,7 @@ dependencies = [
     "aiohttp>=3.14.4",
     # cryptography: CVE-2026-69247 (GHSA-g6cj-pr64-35w5) was introduced in
     # 44.0.0 and fixed in 50.0.0, so the previously-locked 49.0.0 was affected.
-    "cryptography>=50.0.0",
+    "cryptography>=51.0.0",
 ]
 
 [project.scripts]
