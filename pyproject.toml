@@ -94,8 +94,8 @@ dev = [
     "pytest-asyncio>=1.3.0",
     "pytest-timeout>=2.4.0",
     "httpx>=0.29.0",
-    "ruff>=0.17.7",
-    "ty>=1.4.0",
+    "ruff>=0.17.8",
+    "ty>=1.5.0",
     "pip-audit>=2.10.0",
     # pip is a transitive dep of pip-audit (pip-audit -> pip-api -> pip).
     # Explicit floor: pip < 26.2 is vulnerable to PYSEC-2026-3721.
